@@ -5,7 +5,7 @@
 ## 基本形態
 
 
-```diff_c++
+```c++
 #include<iostream>
 include<vector>
 #include<vector>
