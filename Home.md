@@ -43,7 +43,7 @@ int binary_search(vector<int> v,int key){
 
 ## DFS
 
-#ベース
+# ベース
 ```C++
 using Graph = vector<vector<int>>;
 
@@ -54,10 +54,10 @@ int main() {
     // グラフ
     Graph G(N);
     for (int i = 0; i < M; ++i) {
-        int a, b;
-        cin >> a >> b;
-        G[a].push_back(b);
-        G[b].push_back(a);//有向グラフならこの行は削除
+        int from, to;
+        cin >> from >> to;
+        G[from].push_back(to);
+        G[to].push_back(from);//有向グラフならこの行は削除
     }
     return 0;
 }
