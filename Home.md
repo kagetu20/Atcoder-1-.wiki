@@ -40,3 +40,26 @@ int binary_search(vector<int> v,int key){
     return ok;
 }
 ```
+
+## DFS
+
+#ベース
+```diff_C++
+using Graph = vector<vector<int>>;
+
+int main() {
+    // 頂点数と辺数
+    int N, M; cin >> N >> M;
+
+    // グラフ
+    Graph G(N);
+    for (int i = 0; i < M; ++i) {
+        int a, b;
+        cin >> a >> b;
+-        G[a].push_back(b);
++        G[a].push_back(b);
+    }
+    return 0;
+}
+
+```
