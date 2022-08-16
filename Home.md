@@ -65,6 +65,5 @@ int main() {
 ```
 ```diff_c++
 -   G[a].push_back(b);
-    G[b].push_back(a);
 +   G[a].push_back(b);
 ```
