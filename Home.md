@@ -66,17 +66,28 @@ int main() {
 # 深さ優先(DFS)
 ```c++
 
+//タイムスタンプ
+vector<int> first_time;
+vector<int> last_time;
+
 vector<bool> seen; //確認済みか否か
 
-void dfs(const Graph &G, int v){
+void dfs(const Graph &G, int v, int &stamp){
+
+    first_time = stamp;
     
     seen[v] = true;
     for(auto next_v : G[v]){ //vの中身が数字とは限らないため、auto型
         if(seen[next_v]) continue; //訪問済みなら無視
         dfs(G, next_v); 
     }
-}
 
+    last_time = stamp;
+}
+```
+
+# グリッドマップ
+```C++
 
 ```
 # 幅優先(BFS)
