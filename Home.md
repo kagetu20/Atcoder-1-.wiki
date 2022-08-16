@@ -43,17 +43,17 @@ int binary_search(vector<int> v,int key){
 
 ## DFS
 
-# ベース
+# グラフの表現
 ```C++
 using Graph = vector<vector<int>>;
 
 int main() {
     // 頂点数と辺数
-    int N, M; cin >> N >> M;
+    int Vertex, Edge; cin >> Vertex >> Edge;
 
     // グラフ
-    Graph G(N);
-    for (int i = 0; i < M; ++i) {
+    Graph G(Vertex);
+    for (int i = 0; i < Edge; ++i) {
         int from, to;
         cin >> from >> to;
         G[from].push_back(to);
@@ -63,3 +63,6 @@ int main() {
 }
 
 ```
+
+# グリッドマップ
+```C++
