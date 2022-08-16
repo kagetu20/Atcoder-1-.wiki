@@ -79,7 +79,31 @@ void dfs(const Graph &G, int v){
 
 
 ```
+# 幅優先(BFS)
+```c++
+vector<int> seen(Edge, -1);
+queue<bool> que;
 
+void bfs(const Graph &G, int v){
+
+    seen[0] = 0;
+    que.push(0);
+
+    while(!que.empt()){ //queが空になるまで繰り返し
+        
+        //queの先頭を取り出す
+        int v = que.front();
+        que.pop()
+    
+        for(auto next_v : G[v]){ //vの中身が数字とは限らないため、auto型
+
+            if(seen[next_v] != -1) continue; //訪問済みなら無視
+            seem[next_v] = seen[v] + 1;
+            que.push(nv); 
+        }      
+    }
+}
+```
 
 # グリッドマップ
 ```C++
