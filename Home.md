@@ -41,7 +41,7 @@ int binary_search(vector<int> v,int key){
 }
 ```
 
-## DFS
+## 優先探索（DFS, BFS）
 
 # グラフの表現
 ```C++
@@ -63,6 +63,23 @@ int main() {
 }
 
 ```
+#深さ優先(DFS)
+```c++
+
+vector<bool> seen; //確認済みか否か
+
+void dfs(const Graph &G, int v){
+    
+    seen[v] = true;
+    for(auto next_v : G[v]){ //vの中身が数字とは限らないため、auto型
+        if(seen[next_v]) continue; //訪問済みなら無視
+        dfs(G, next_v); 
+    }
+}
+
+
+```
+
 
 # グリッドマップ
 ```C++
