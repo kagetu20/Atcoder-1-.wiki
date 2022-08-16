@@ -116,5 +116,3 @@ void bfs(const Graph &G, int v){
 }
 ```
 
-# グリッドマップ
-```C++
