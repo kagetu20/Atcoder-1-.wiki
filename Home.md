@@ -6,14 +6,14 @@
 
 
 `diff_c
-#include<iostream>
-#include<vector>
-#include<vector>
+    #include<iostream>
+    #include<vector>
+    #include<vector>
 
-using namespace std;
-int main{
+    using namespace std;
+    int main{
 
-    return 0;
-}
+        return 0;
+    }
 `
 
