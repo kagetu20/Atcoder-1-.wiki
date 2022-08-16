@@ -57,7 +57,7 @@ int main() {
         int a, b;
         cin >> a >> b;
         G[a].push_back(b);
-        G[b].push_back(a);
+        G[b].push_back(a);//有向グラフならこの行は削除
     }
     return 0;
 }
