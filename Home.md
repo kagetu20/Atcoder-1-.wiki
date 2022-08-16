@@ -5,7 +5,7 @@
 ## 基本形態
 
 
-`   
+```   
     diff_c
     #include<iostream>
     #include<vector>
@@ -16,5 +16,5 @@
 
         return 0;
     }
-`
+```
 
