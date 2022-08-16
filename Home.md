@@ -24,7 +24,6 @@ bool is_OK(vector<int> v, int index, int key){
 
     if(v[index] >= key) return true;
     else return false;
-
 }
 
 int binary_search(vector<int> v,int key){
@@ -33,12 +32,9 @@ int binary_search(vector<int> v,int key){
     int ok = v.size();
 
     while(abs(ok - ng) > 1){
-
         int mid = (ok + ng)/2;
-
         if(is_OK(v, mid, key)) ok = mid;
         else ng = mid;
-
     } 
 
     return ok;
