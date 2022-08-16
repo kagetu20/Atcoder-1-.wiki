@@ -63,7 +63,7 @@ int main() {
 }
 
 ```
-#深さ優先(DFS)
+# 深さ優先(DFS)
 ```c++
 
 vector<bool> seen; //確認済みか否か
