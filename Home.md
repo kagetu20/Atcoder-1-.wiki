@@ -56,8 +56,8 @@ int main() {
     for (int i = 0; i < M; ++i) {
         int a, b;
         cin >> a >> b;
--        G[a].push_back(b);
-+        G[a].push_back(b);
+        G[a].push_back(b);
+        G[a].push_back(b);
     }
     return 0;
 }
