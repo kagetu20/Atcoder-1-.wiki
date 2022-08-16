@@ -4,14 +4,12 @@
 
 ## 基本形態
 
-
 ```c++
-#include<iostream>
-include<vector>
-#include<vector>
+#include <bits/stdc++.h>
 
 using namespace std;
-int main{
+using ll = long long;
+int main(){
 
     return 0;
 }
