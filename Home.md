@@ -86,7 +86,7 @@ void dfs(const Graph &G, int v, int &stamp){
 }
 ```
 
-グリッドマップ
+* グリッドマップ
 ```C++
 
 ```
