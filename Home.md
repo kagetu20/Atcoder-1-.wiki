@@ -57,9 +57,14 @@ int main() {
         int a, b;
         cin >> a >> b;
         G[a].push_back(b);
-        G[a].push_back(b);
+        G[b].push_back(a);
     }
     return 0;
 }
 
+```
+```diff_c++
+-   G[a].push_back(b);
+    G[b].push_back(a);
++   G[a].push_back(b);
 ```
