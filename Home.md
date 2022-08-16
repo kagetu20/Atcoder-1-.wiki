@@ -44,7 +44,7 @@ int binary_search(vector<int> v,int key){
 ## DFS
 
 #ベース
-```diff_C++
+```C++
 using Graph = vector<vector<int>>;
 
 int main() {
